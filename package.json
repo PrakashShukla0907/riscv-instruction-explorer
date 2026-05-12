@@ -12,6 +12,7 @@
     "tier2": "node index.js --tier2",
     "tier3": "node index.js --tier3",
     "fetch": "node scripts/fetch_data.js",
+    "gen-graph": "node scripts/generate_svg.js",
     "test": "node tests/run_all.js"
   },
   "engines": {

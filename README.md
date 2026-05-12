@@ -150,9 +150,21 @@ TOTAL — 114 extensions
   Total edges: 57
 ```
 
-A **Graphviz DOT file** is also generated at `output/sharing_graph.dot`:
+#### Rendered Graph (Graphviz)
 
-```
+The tool generates a `sharing_graph.dot` file that can be rendered with Graphviz.  
+Each **edge label** is the count of instructions shared between the two extensions.
+
+![RISC-V Extension Sharing Graph](assets/sharing_graph.svg)
+
+> The graph shows three natural clusters:
+> - **Vector crypto** (`rv_zvkn`, `rv_zvks`, `rv_zvbb`, …) — top cluster
+> - **Scalar crypto (rv)** (`rv_zk`, `rv_zkn`, `rv_zks`, `rv_zbb`, …) — middle cluster
+> - **rv64 + rv32 crypto** (`rv64_zk`, `rv32_zk`, …) — bottom clusters
+
+A **Graphviz DOT file** is generated at `output/sharing_graph.dot`:
+
+```bash
 # Render to SVG
 dot -Tsvg output/sharing_graph.dot -o output/sharing_graph.svg
 # Or PNG
@@ -213,6 +225,8 @@ riscv-instruction-explorer/
 │   ├── crossref.test.js   # 16 unit tests for crossref.js
 │   ├── graph.test.js      # 10 unit tests for graph.js
 │   └── run_all.js         # Test runner
+├── assets/
+│   └── sharing_graph.svg  # Rendered extension sharing graph (SVG)
 ├── data/                  # Created by fetch_data.js (gitignored)
 │   ├── instr_dict.json
 │   └── riscv-isa-manual/
