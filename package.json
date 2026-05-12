@@ -1,0 +1,31 @@
+{
+  "name": "riscv-instruction-explorer",
+  "version": "1.0.0",
+  "description": "RISC-V Mentorship Coding Challenge — Instruction Set Explorer: Tier 1 parsing, Tier 2 ISA manual cross-reference, Tier 3 sharing graph.",
+  "main": "index.js",
+  "bin": {
+    "riscv-explorer": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "tier1": "node index.js --tier1",
+    "tier2": "node index.js --tier2",
+    "tier3": "node index.js --tier3",
+    "fetch": "node scripts/fetch_data.js",
+    "test": "node tests/run_all.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "riscv",
+    "risc-v",
+    "instruction-set",
+    "isa",
+    "parser",
+    "open-source"
+  ],
+  "author": "Prakash Shukla",
+  "license": "MIT",
+  "devDependencies": {}
+}
